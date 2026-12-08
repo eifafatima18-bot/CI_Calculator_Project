@@ -4,9 +4,7 @@ print("       SIMPLE CALCULATOR")
 print("================================")
 
 def add(a, b):
-    print("\nPerforming Addition...")
-    result = a + b
-    print("Addition Result:", result)
+    result = sum([a, b])
     return result
 
 
